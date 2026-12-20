@@ -59,7 +59,7 @@ footer{font-size:1rem;color:var(--muted);text-align:center;padding-bottom:1.5rem
 <p>游戏启动时可能请求手部追踪权限（<code>HAND_TRACKING</code>）。授权后，游戏读取手部关节和指尖位置、方向、手势及追踪状态，用于显示虚拟手、检测触摸和捏合、拖放棋子及双手移桌。在 PICO 4、PICO 4 Pro 和 PICO 4 Ultra 上，游戏还会同时判断手部与手柄活动，以切换输入方式。拒绝或撤回授权会影响裸手交互，您可改用已连接的手柄。</p>
 
 <h3>眼动辅助</h3>
-<p>在支持眼动的机型上，启用选点模式时，游戏可能在启动时请求视线追踪权限（<code>EYE_TRACKING</code>）。获准后，游戏读取眼部位置、方向或合成注视方向，以确定您正在看的按钮或战盘落点。您可以改用「近距离直取」或手柄。眼动不可用时，部分选点模式可使用头部朝向。PICO 4、PICO 4 Pro 和 PICO 4 Ultra 不使用眼动选点，裸手模式用食指触碰菜单。</p>
+<p>PICO Space Pro 版在启动时可能请求视线追踪权限（<code>EYE_TRACKING</code>），并声明眼动追踪注视点渲染权限（<code>com.pico.xrpermission.ETFR</code>）。系统可根据注视位置分配渲染精度，使视线中心的画面更清晰。获准后，游戏读取眼部位置、方向或合成注视方向，以确定您正在看的按钮或战盘落点。您可以改用「近距离直取」或手柄。眼动不可用时，部分选点模式可使用头部朝向。PICO 4、PICO 4 Pro 和 PICO 4 Ultra 版不声明上述两项权限，不使用眼动选点，裸手模式用食指触碰菜单。</p>
 
 <h3>桌面吸附</h3>
 <p>PICO 4 Ultra 和 PICO Space Pro 支持自动桌面吸附。点选「桌面吸附」后，游戏会通过系统空间服务查找水平面，可能请求空间数据权限（<code>SPATIAL_DATA</code>）。游戏使用平面标识、类型、位置、方向、大小和边界，计算战盘应摆放的位置。您可以选择「停止搜索」或「解除吸附」。拒绝授权后仍可手动校准，也可不贴合实体桌面。手动校准仅按指尖或手柄的位置判断桌面高度。</p>
@@ -100,8 +100,8 @@ footer{font-size:1rem;color:var(--muted);text-align:center;padding-bottom:1.5rem
 <section id="providers">
 <h2>四、平台、第三方组件和本政策网页</h2>
 <h3>PICO 系统、开发工具和商店</h3>
-<p>本游戏使用海南创见未来科技有限公司及其关联方提供的 PICO 系统和 PICO Unity Integration SDK 3.4.0，实现头显显示、透视、追踪、控制器输入和空间检测。平台通过头显传感器和系统算法处理图像及动作，向游戏提供第一节说明的定位和交互数据。设备、系统和 SDK 还可能为兼容性、稳定性和故障处理而处理设备、系统版本及诊断信息。</p>
-<p>安装包还声明了 PICO SDK 带入的修改系统设置权限（<code>android.permission.WRITE_SETTINGS</code>）和企业组件 BAuthLib 带入的授权检查权限（<code>com.pvr.tobactivate.permission.AUTH_CHECK</code>）。游戏玩法不主动要求您授予修改系统设置的特殊权限，也不主动发起企业激活检查。权限声明本身不代表您已授权或系统设置已被修改。</p>
+<p>本游戏使用海南创见未来科技有限公司及其关联方提供的 PICO 系统和 PICO Unity Integration SDK，实现头显显示、透视、追踪、控制器输入和空间检测。PICO 4、PICO 4 Pro 和 PICO 4 Ultra 版使用 SDK 3.4.0，PICO Space Pro 版使用 SDK 6.3.2。平台通过头显传感器和系统算法处理图像及动作，向游戏提供第一节说明的定位和交互数据。设备、系统和 SDK 还可能为兼容性、稳定性和故障处理而处理设备、系统版本及诊断信息。</p>
+<p>两个版本均声明了 PICO SDK 带入的修改系统设置权限（<code>android.permission.WRITE_SETTINGS</code>）。只有 PICO 4 系列版本还声明了企业组件 BAuthLib 带入的授权检查权限（<code>com.pvr.tobactivate.permission.AUTH_CHECK</code>）。游戏玩法不主动要求您授予修改系统设置的特殊权限，也不主动发起企业激活检查。权限声明本身不代表您已授权或系统设置已被修改。</p>
 <p>如您通过 PICO 商店获取应用，平台及相关支付服务可能为提供购买、下载、安装或退款服务，处理您的平台账号、设备、订单及支付信息。游戏不要求您在游戏内填写银行卡号、支付密码或 PICO 账号密码。有关平台数据及其保存、管理方式，您可查看<a href="https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/Pico/7921c887-a371-42dc-9c03-9ec84208dc5c.html" rel="noreferrer">《PICO 隐私政策》</a>，或联系 <a href="mailto:service@picoxr.com">service@picoxr.com</a>。</p>
 
 <h3>Unity 引擎与网页渲染</h3>
